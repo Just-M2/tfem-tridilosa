@@ -1,0 +1,19 @@
+# Rust build artifacts
+rust_gui/target/
+**/*.rs.bk
+Cargo.lock
+
+# Julia & runtime scratch files
+julia_engine/active_model.json
+*.log
+*.tmp
+
+# Reference PDFs & copyrighted books
+*.pdf
+*.djvu
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
